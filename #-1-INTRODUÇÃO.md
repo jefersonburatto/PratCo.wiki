@@ -23,3 +23,9 @@ Esta seção apresenta o Business Model Canvas, mais conhecido como Canvas, uma 
 8. Fontes de receita: São as formas de obter receita por meio de propostas de valor.
 9. Estrutura de custos: São os custos relevantes necessários para que a estrutura proposta possa funcionar.
 
+<Um exemplo de Canvas, contendo os nove blocos, pode ser visualizado na imagem abaixo.>
+
+
+
+
+
