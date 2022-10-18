@@ -12,6 +12,7 @@ Nesta seção são descritos, em linhas gerais, o cenário atual do negócio a s
 | A solução seria... | <Liste os requisitos esperados da solução a ser construída, relacionados ao problema identificado. Tecnologias específicas para a solução do problema apresentado> |
 
 ## 1.2 BUSINESS MODEL CANVAS
+
 Esta seção apresenta o Business Model Canvas, mais conhecido como Canvas, uma ferramenta de planejamento estratégico formatada em nove blocos, que permite desenvolver, discutir e visualizar o modelo de negócio relacionado ao projeto proposto. Neste sentido, são apresentadas algumas sugestões de operação e geração de valor do negócio ao mercado, e de mapeamento de possíveis fluxos e processos. Esta ferramenta é um mapa visual pré-formatado que contém nove blocos descritos em:
 1. Proposta de valor: O que sua empresa vai oferecer para o mercado que realmente terá valor para os clientes.
 2. Segmento de clientes: Quais segmentos de clientes serão foco da sua empresa.
@@ -25,7 +26,32 @@ Esta seção apresenta o Business Model Canvas, mais conhecido como Canvas, uma 
 
 <Um exemplo de Canvas, contendo os nove blocos, pode ser visualizado na imagem abaixo.>
 
+![Business Model Canvas](https://www.gettyimages.de/detail/illustration/business-model-canvas-design-vector-lizenfreie-illustration/1226105650?adppopup=true)
 
+### 1.3 VISÃO GERAL DA SOLUÇÃO
 
+Esta seção apresenta de maneira detalhada as principais ideias do projeto a ser desenvolvido, destacando as principais funcionalidades que caracterizam o sistema.
 
+<Na concepção da documentação do sistema é importante que haja uma visão geral sobre o sistema, (em alguns casos este tópico é chamado de sumário executivo) que deve ser um texto corrido sem a necessidade de nenhuma estrutura em especial. Nele deve conter a principal ideia do cliente sobre o sistema. A criação de uma visão geral deve ser feita sempre após conversar com o cliente e usuários, o analista deve ter em mente que este documento descreve as principais preocupações dos clientes. Abaixo segue o exemplo de uma visão geral de um sistema de locadora.
+ - É proposto o desenvolvimento de um sistema de controle de vídeo locadora, que vai informatizar as funções de empréstimo, devolução e reserva de fitas. O objetivo de o sistema é tonar mais rápido o processo de empréstimo e garantir melhor segurança, ao mesmo tempo possibilitar melhor controle das informações por parte da gerência. Deverão ser gerados os seguintes relatórios: empréstimos por clientes, empréstimos por fitas e empréstimos por mês. O sistema deverá calcular automaticamente o valor dos pagamentos a serem efetuados em cada empréstimo, inclusive multas e descontos devidos. A impossibilidade de efetuar um pagamento deve deixar o cliente suspenso, ou seja, impossibilitando de tomar emprestadas novas fitas até saldar a dívida.>
+
+#### 1.4 DESCRIÇÃO DOS USUÁRIOS
+
+Esta seção descreve os futuros usuários da aplicação e os principais problemas que limitam sua produtividade.
+
+< Os usuários são um subconjunto dos stakeholders identificados. Para efetivamente prover produtos e
+serviços que atendam às necessidades dos usuários, é necessário entender os desafios que eles enfrentam
+para executar em suas funções.>
+
+# 2 DETALHAMENTO DO PROCESSO DE DESENVOLVIMENTO DE SOFTWARE
+
+Esta seção descreve as diversas fases, tarefas e atividades que compreendem o desenvolvimento do produto de software. Um processo é um conjunto estruturado de atividades necessárias para desenvolver um sistema de software.
+
+<Um modelo de processo de software deve ser escolhido com base: na natureza do projeto e da aplicação; nos métodos e ferramentas a serem utilizados; e nos controles e produtos que precisam ser entregues. Entretanto, a equipe poderá criar seu próprio processo ou adaptar algum processo à sua realidade.>
+
+# 3 ESTRUTURA ANALÍTICA DO PROJETO
+
+Esta seção descreve a EAP (Estrutura Analítica do Projeto), uma subdivisão hierárquica do trabalho do projeto em partes menores, mais facilmente gerenciáveis. Nela, está organizado o que deve ser feito para produzir as entregas do projeto.
+
+<Exemplo:>
 
