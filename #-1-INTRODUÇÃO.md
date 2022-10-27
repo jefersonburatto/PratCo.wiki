@@ -43,15 +43,3 @@ Esta seção descreve os futuros usuários da aplicação e os principais proble
 serviços que atendam às necessidades dos usuários, é necessário entender os desafios que eles enfrentam
 para executar em suas funções.>
 
-# 2 DETALHAMENTO DO PROCESSO DE DESENVOLVIMENTO DE SOFTWARE
-
-Esta seção descreve as diversas fases, tarefas e atividades que compreendem o desenvolvimento do produto de software. Um processo é um conjunto estruturado de atividades necessárias para desenvolver um sistema de software.
-
-<Um modelo de processo de software deve ser escolhido com base: na natureza do projeto e da aplicação; nos métodos e ferramentas a serem utilizados; e nos controles e produtos que precisam ser entregues. Entretanto, a equipe poderá criar seu próprio processo ou adaptar algum processo à sua realidade.>
-
-# 3 ESTRUTURA ANALÍTICA DO PROJETO
-
-Esta seção descreve a EAP (Estrutura Analítica do Projeto), uma subdivisão hierárquica do trabalho do projeto em partes menores, mais facilmente gerenciáveis. Nela, está organizado o que deve ser feito para produzir as entregas do projeto.
-
-<Exemplo:>
-
