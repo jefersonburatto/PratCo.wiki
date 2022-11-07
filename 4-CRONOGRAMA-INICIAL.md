@@ -6,4 +6,4 @@ projeto, o que conterão e quando eles ocorrerão.
 | <Descrição do marco do projeto>  | <Artefatos a serem entregues> | <dd/mm/aaaa> | <dd/mm/aaaa> |
 |                  |               |                |                |
 |                  |               |                |                |
-
+|                  |               |                |                |
