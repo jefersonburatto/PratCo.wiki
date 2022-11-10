@@ -98,7 +98,7 @@ assinale sua prioridade.>
  - Quando o sistema gerar o extrato bancário o sistema deve imprimir o extrato em até 5 segundos.
  - O sistema deve ser desenvolvido utilizando a linguagem Java.>
 
-#######1.7 REGRA DE NEGÓCIO 
+####### 1.7 REGRA DE NEGÓCIO 
 
 Esta seção apresenta as regras de negócio, que são declarações que definem ou restringem algum aspecto
 do negócio e que podem ser implementadas por um sistema computacional.
