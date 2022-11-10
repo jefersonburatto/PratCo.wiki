@@ -35,11 +35,5 @@ Esta seção apresenta de maneira detalhada as principais ideias do projeto a se
 <Na concepção da documentação do sistema é importante que haja uma visão geral sobre o sistema, (em alguns casos este tópico é chamado de sumário executivo) que deve ser um texto corrido sem a necessidade de nenhuma estrutura em especial. Nele deve conter a principal ideia do cliente sobre o sistema. A criação de uma visão geral deve ser feita sempre após conversar com o cliente e usuários, o analista deve ter em mente que este documento descreve as principais preocupações dos clientes. Abaixo segue o exemplo de uma visão geral de um sistema de locadora.
  - É proposto o desenvolvimento de um sistema de controle de vídeo locadora, que vai informatizar as funções de empréstimo, devolução e reserva de fitas. O objetivo de o sistema é tonar mais rápido o processo de empréstimo e garantir melhor segurança, ao mesmo tempo possibilitar melhor controle das informações por parte da gerência. Deverão ser gerados os seguintes relatórios: empréstimos por clientes, empréstimos por fitas e empréstimos por mês. O sistema deverá calcular automaticamente o valor dos pagamentos a serem efetuados em cada empréstimo, inclusive multas e descontos devidos. A impossibilidade de efetuar um pagamento deve deixar o cliente suspenso, ou seja, impossibilitando de tomar emprestadas novas fitas até saldar a dívida.>
 
-#### 1.4 DESCRIÇÃO DOS USUÁRIOS
 
-Esta seção descreve os futuros usuários da aplicação e os principais problemas que limitam sua produtividade.
-
-< Os usuários são um subconjunto dos stakeholders identificados. Para efetivamente prover produtos e
-serviços que atendam às necessidades dos usuários, é necessário entender os desafios que eles enfrentam
-para executar em suas funções.>
 
