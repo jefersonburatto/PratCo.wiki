@@ -56,7 +56,7 @@ Esta seção apresenta as necessidades, características ou funcionalidades espe
 <Em sistemas grandes é comum haver muitos casos de uso e, para facilitar a visualização deste documento,
 você pode agrupá-los em subseções de casos de uso correlacionados.>
 
-| [RF <xxx> ] <Nome do requisito funcional>     |
+| [RF xxx ] < Nome do requisito funcional >     |
 |--------------------------------|
 | **Prioridade**: ( ) Desejável ( ) Essencial ( ) Importante |
 
@@ -90,7 +90,7 @@ Nesta seção, estão especificados os requisitos não funcionais ou atributos d
 <Cada RNF deve ser especificado em uma subseção própria, como indicado abaixo. Descreva o RNF,
 assinale sua prioridade.>
 
-| [RNF <xxx> ] < Nome do requisito funcional>           |
+| [RNF xxx ] < Nome do requisito funcional >           |
 |--------------------------------|
 | **Prioridade**: ( ) Desejável ( ) Essencial ( ) Importante |
 
@@ -111,6 +111,8 @@ sistema e fazem parte de um ou mais casos de uso.>
 |--------------------------------|
 | **Prioridade**: ( ) Desejável ( ) Essencial ( ) Importante |
 
-
+Exemplos de regras de negócio:
+ - Reduzir para um dia o tempo de geração da folha de pagamento de salários.
+ - Quando o sistema gerar o extrato bancário o sistema deve apresentar a movimentação dos 5 último dias.
 
 
