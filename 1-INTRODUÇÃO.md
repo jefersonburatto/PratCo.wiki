@@ -56,9 +56,9 @@ Esta seção apresenta as necessidades, características ou funcionalidades espe
 <Em sistemas grandes é comum haver muitos casos de uso e, para facilitar a visualização deste documento,
 você pode agrupá-los em subseções de casos de uso correlacionados.>
 
-| [RF xxx ] <Nome do requisito funcional>     |
-|-----------------| ---------------|
-| Prioridade: ( ) Desejável ( ) Essencial ( ) Importante |
+| [RF <xxx> ] <Nome do requisito funcional>     |
+|--------------------------------|
+| **Prioridade**: ( ) Desejável ( ) Essencial ( ) Importante |
 
 Exemplos de requisitos funcionais:
  - O sistema deve permitir a geração da folha de pagamento a partir de um período especificado pelo usuário e com base no registro de produção dos operários.
@@ -90,16 +90,15 @@ Nesta seção, estão especificados os requisitos não funcionais ou atributos d
 <Cada RNF deve ser especificado em uma subseção própria, como indicado abaixo. Descreva o RNF,
 assinale sua prioridade.>
 
-| [RNF xxx ] < Nome do requisito funcional           |
-|-----------------| ---------------|
+| [RNF <xxx> ] < Nome do requisito funcional>           |
+|--------------------------------|
 | **Prioridade**: ( ) Desejável ( ) Essencial ( ) Importante |
-|                 |                  |
 
 <Exemplos de requisitos não funcionais:
  - Quando o sistema gerar o extrato bancário o sistema deve imprimir o extrato em até 5 segundos.
  - O sistema deve ser desenvolvido utilizando a linguagem Java.>
 
-######## 1.7 REGRA DE NEGÓCIO 
+#######1.7 REGRA DE NEGÓCIO 
 
 Esta seção apresenta as regras de negócio, que são declarações que definem ou restringem algum aspecto
 do negócio e que podem ser implementadas por um sistema computacional.
@@ -108,7 +107,9 @@ do negócio e que podem ser implementadas por um sistema computacional.
 ações quando determinada condição é satisfeita. Regras de negócio restringem o comportamento do
 sistema e fazem parte de um ou mais casos de uso.>
 
-
+| [RN xxx ] < Nome regra de negócio>         |
+|--------------------------------|
+| **Prioridade**: ( ) Desejável ( ) Essencial ( ) Importante |
 
 
 
