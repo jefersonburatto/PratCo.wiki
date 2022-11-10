@@ -41,3 +41,5 @@ necessárias alterações no código-fonte para mantê-lo funcional.
 seu trabalho com quadros Kanban. O Trello é uma ferramenta prática para gestão geral de tarefas para
 projetos de todos os tamanhos. As equipes arrastam tarefas de um quadro para outro à medida que o
 trabalho é concluído. >
+
+<Importar imagem do Trello do projeto aqui. >
