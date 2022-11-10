@@ -28,14 +28,14 @@ Esta seção apresenta o Business Model Canvas, mais conhecido como Canvas, uma 
 
 ![Business Model Canvas](https://www.gettyimages.de/detail/illustration/business-model-canvas-design-vector-lizenfreie-illustration/1226105650?adppopup=true)
 
-### 1.3 VISÃO GERAL DA SOLUÇÃO
+## 1.3 VISÃO GERAL DA SOLUÇÃO
 
 Esta seção apresenta de maneira detalhada as principais ideias do projeto a ser desenvolvido, destacando as principais funcionalidades que caracterizam o sistema.
 
 <Na concepção da documentação do sistema é importante que haja uma visão geral sobre o sistema, (em alguns casos este tópico é chamado de sumário executivo) que deve ser um texto corrido sem a necessidade de nenhuma estrutura em especial. Nele deve conter a principal ideia do cliente sobre o sistema. A criação de uma visão geral deve ser feita sempre após conversar com o cliente e usuários, o analista deve ter em mente que este documento descreve as principais preocupações dos clientes. Abaixo segue o exemplo de uma visão geral de um sistema de locadora.
  - É proposto o desenvolvimento de um sistema de controle de vídeo locadora, que vai informatizar as funções de empréstimo, devolução e reserva de fitas. O objetivo de o sistema é tonar mais rápido o processo de empréstimo e garantir melhor segurança, ao mesmo tempo possibilitar melhor controle das informações por parte da gerência. Deverão ser gerados os seguintes relatórios: empréstimos por clientes, empréstimos por fitas e empréstimos por mês. O sistema deverá calcular automaticamente o valor dos pagamentos a serem efetuados em cada empréstimo, inclusive multas e descontos devidos. A impossibilidade de efetuar um pagamento deve deixar o cliente suspenso, ou seja, impossibilitando de tomar emprestadas novas fitas até saldar a dívida.>
 
-#### 1.4 ATORES
+## 1.4 ATORES
 
 Esta seção apresenta cada ator que desempenha um papel particular de usuário da aplicação.
 
@@ -49,7 +49,7 @@ informações com a aplicação a ser desenvolvida. >
 |              |           |
 |              |           |
 
-##### 1.5 REQUISITOS FUNCIONAIS
+## 1.5 REQUISITOS FUNCIONAIS
 
 Esta seção apresenta as necessidades, características ou funcionalidades esperadas nos processos que são atendidos pelo software proposto.
 
@@ -64,7 +64,7 @@ Exemplos de requisitos funcionais:
  - O sistema deve permitir a geração da folha de pagamento a partir de um período especificado pelo usuário e com base no registro de produção dos operários.
  - O sistema deve gerar extrato bancário contendo nome, hora, data, saldo e movimentação.
 
-###### 1.6 REQUISITOS NÃO FUNCIONAIS
+## 1.6 REQUISITOS NÃO FUNCIONAIS
 
 Nesta seção, estão especificados os requisitos não funcionais ou atributos de qualidade que não estão diretamente relacionados à funcionalidade de um sistema.
 
@@ -98,7 +98,7 @@ assinale sua prioridade.>
  - Quando o sistema gerar o extrato bancário o sistema deve imprimir o extrato em até 5 segundos.
  - O sistema deve ser desenvolvido utilizando a linguagem Java.>
 
-####### 1.7 REGRA DE NEGÓCIO 
+## 1.7 REGRA DE NEGÓCIO 
 
 Esta seção apresenta as regras de negócio, que são declarações que definem ou restringem algum aspecto
 do negócio e que podem ser implementadas por um sistema computacional.
