@@ -90,9 +90,10 @@ Nesta seção, estão especificados os requisitos não funcionais ou atributos d
 <Cada RNF deve ser especificado em uma subseção própria, como indicado abaixo. Descreva o RNF,
 assinale sua prioridade.>
 
-| [RNF<xxx>] <Nome do requisito funcional>     |
+| [RNF <xxx> ] <Nome do requisito funcional>            |
 |-----------------| ---------------|
 | **Prioridade**: ( ) Desejável ( ) Essencial ( ) Importante |
+|                 |                  |
 
 <Exemplos de requisitos não funcionais:
  - Quando o sistema gerar o extrato bancário o sistema deve imprimir o extrato em até 5 segundos.
