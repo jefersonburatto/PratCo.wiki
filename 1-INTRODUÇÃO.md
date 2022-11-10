@@ -46,8 +46,8 @@ informações com a aplicação a ser desenvolvida. >
 | Ator |  Descrição |
 |-----------------| ---------------|
 | < Indique o nome do ator >  | <Apresente uma breve descrição do ator. Se o ator for uma generalização de um conjunto de atores, isso deve ser indicado.> |
-| ----------------| ----------------------- |
-| ----------------| ----------------------- |
+|              |           |
+|              |           |
 
 ##### 1.5 REQUISITOS FUNCIONAIS
 
