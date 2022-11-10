@@ -35,5 +35,80 @@ Esta seção apresenta de maneira detalhada as principais ideias do projeto a se
 <Na concepção da documentação do sistema é importante que haja uma visão geral sobre o sistema, (em alguns casos este tópico é chamado de sumário executivo) que deve ser um texto corrido sem a necessidade de nenhuma estrutura em especial. Nele deve conter a principal ideia do cliente sobre o sistema. A criação de uma visão geral deve ser feita sempre após conversar com o cliente e usuários, o analista deve ter em mente que este documento descreve as principais preocupações dos clientes. Abaixo segue o exemplo de uma visão geral de um sistema de locadora.
  - É proposto o desenvolvimento de um sistema de controle de vídeo locadora, que vai informatizar as funções de empréstimo, devolução e reserva de fitas. O objetivo de o sistema é tonar mais rápido o processo de empréstimo e garantir melhor segurança, ao mesmo tempo possibilitar melhor controle das informações por parte da gerência. Deverão ser gerados os seguintes relatórios: empréstimos por clientes, empréstimos por fitas e empréstimos por mês. O sistema deverá calcular automaticamente o valor dos pagamentos a serem efetuados em cada empréstimo, inclusive multas e descontos devidos. A impossibilidade de efetuar um pagamento deve deixar o cliente suspenso, ou seja, impossibilitando de tomar emprestadas novas fitas até saldar a dívida.>
 
+#### 1.4 ATORES
+
+Esta seção apresenta cada ator que desempenha um papel particular de usuário da aplicação.
+
+< Cada ator representa um papel particular de usuário da aplicação. Porém, além de representar pessoas, os
+atores também podem ser dispositivos de hardware ou até outras aplicações que devam trocar
+informações com a aplicação a ser desenvolvida. > 
+
+| Ator |  Descrição |
+|-----------------| ---------------|
+| < Indique o nome do ator >  | <Apresente uma breve descrição do ator. Se o ator for uma generalização de um conjunto de atores, isso deve ser indicado.> |
+| ----------------| ----------------------- |
+| ----------------| ----------------------- |
+
+##### 1.5 REQUISITOS FUNCIONAIS
+
+Esta seção apresenta as necessidades, características ou funcionalidades esperadas nos processos que são atendidos pelo software proposto.
+
+<Em sistemas grandes é comum haver muitos casos de uso e, para facilitar a visualização deste documento,
+você pode agrupá-los em subseções de casos de uso correlacionados.>
+
+| [RF<xxx>] <Nome do requisito funcional>     |
+|-----------------| ---------------|
+| Prioridade: ( ) Desejável ( ) Essencial ( ) Importante |
+
+Exemplos de requisitos funcionais:
+ - O sistema deve permitir a geração da folha de pagamento a partir de um período especificado pelo usuário e com base no registro de produção dos operários.
+ - O sistema deve gerar extrato bancário contendo nome, hora, data, saldo e movimentação.
+
+###### 1.6 REQUISITOS NÃO FUNCIONAIS
+
+Nesta seção, estão especificados os requisitos não funcionais ou atributos de qualidade que não estão diretamente relacionados à funcionalidade de um sistema.
+
+<Alguns exemplos de categorias de RNFs seguem abaixo:
+<OBS: anexar imagem da árvore de categoria dos requisitos não funcionais>
+ - Confiabilidade: RNFs associados à frequência e severidade de falhas da aplicação e habilidade de recuperação delas.
+ - Desempenho: RNFs associados à eficiência, uso de recursos e tempo de resposta da aplicação.
+ - Documentação: RNFs associados à documentação online do sistema, sistemas de ajuda e sobre o sistema, novidades etc.
+ - Implantação: RNFs associados ao modo como será implantada a solução.
+ - Implementação: RNFs associados a padrões obrigatórios; linguagens de programação; limites de recursos; ambientes operacionais; sistemas de gerenciamento de banco de dados etc.
+ - Interfaces com Sistemas Externos: RNFs associados às restrições entre estes sistemas como o formato em que os dados serão transportados de um para outro, a definição do protocolo de comunicação etc.
+ - Interfaces com Usuário: RNFs associados à interface com o usuário, considerando as demandas do cliente quanto ao padrão visual a ser adotado através da definição de estilo, cores, grau de interação etc.
+ - Interfaces de Comunicação: RNFs associados a qualquer interface de comunicação com outros sistemas como LAN (Local Area Network), dispositivos de serviços remotos etc.
+ - Interfaces de Hardware: RNFs associados a alguma interface de hardware necessária para o sistema, incluindo a estrutura lógica local, endereços físicos, comportamento esperado etc.
+ - Legal: RNFs associados às restrições legais, garantias, declarações de propriedades e patentes, marcas registradas, logos ou questões de adequações que o software deve possuir.
+ - Licenciamento: RNFs associados às condições de licenciamento e distribuição do sistema ou outras restrições que o software deva exibir.
+ - Padrões: RNFs associados a padrões ou normas que devem ser seguidos pela aplicação ou pelo seu processo de desenvolvimento.
+ - Performance: RNFs associados ao comportamento do produto ou sistema em situações de estresse ou adversas.
+ - Segurança: RNFs associados à integridade, privacidade e autenticidade dos dados da aplicação.
+ - Suportabilidade: RNFs associados à manutenibilidade do sistema como a adaptação e evolução, compatibilidade, configurações e escalabilidade.
+ - Usabilidade: RNFs associados à facilidade de uso da aplicação.
+
+<Cada RNF deve ser especificado em uma subseção própria, como indicado abaixo. Descreva o RNF,
+assinale sua prioridade.>
+
+| [RNF<xxx>] <Nome do requisito funcional>     |
+|-----------------| ---------------|
+| **Prioridade**: ( ) Desejável ( ) Essencial ( ) Importante |
+
+<Exemplos de requisitos não funcionais:
+ - Quando o sistema gerar o extrato bancário o sistema deve imprimir o extrato em até 5 segundos.
+ - O sistema deve ser desenvolvido utilizando a linguagem Java.>
+
+####### 1.7 REGRA DE NEGÓCIO 
+
+Esta seção apresenta as regras de negócio, que são declarações que definem ou restringem algum aspecto
+do negócio e que podem ser implementadas por um sistema computacional.
+
+<As RNs são definidas através de uma declaração independente que especifica a execução de uma ou mais
+ações quando determinada condição é satisfeita. Regras de negócio restringem o comportamento do
+sistema e fazem parte de um ou mais casos de uso.>
+
+
+
+
 
 
