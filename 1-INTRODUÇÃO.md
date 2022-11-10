@@ -56,7 +56,7 @@ Esta seção apresenta as necessidades, características ou funcionalidades espe
 <Em sistemas grandes é comum haver muitos casos de uso e, para facilitar a visualização deste documento,
 você pode agrupá-los em subseções de casos de uso correlacionados.>
 
-| [RF<xxx>] <Nome do requisito funcional>     |
+| [RF xxx ] <Nome do requisito funcional>     |
 |-----------------| ---------------|
 | Prioridade: ( ) Desejável ( ) Essencial ( ) Importante |
 
@@ -90,7 +90,7 @@ Nesta seção, estão especificados os requisitos não funcionais ou atributos d
 <Cada RNF deve ser especificado em uma subseção própria, como indicado abaixo. Descreva o RNF,
 assinale sua prioridade.>
 
-| [RNF <xxx> ] <Nome do requisito funcional>            |
+| [RNF xxx ] < Nome do requisito funcional           |
 |-----------------| ---------------|
 | **Prioridade**: ( ) Desejável ( ) Essencial ( ) Importante |
 |                 |                  |
