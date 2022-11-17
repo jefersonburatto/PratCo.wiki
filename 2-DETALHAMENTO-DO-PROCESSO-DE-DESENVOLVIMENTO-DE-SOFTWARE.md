@@ -37,9 +37,6 @@ monitoramento de desempenho, ações corretivas e adaptação. É necessário en
 software desenvolvido funcionará em um ambiente em constante evolução, portanto, podem ser
 necessárias alterações no código-fonte para mantê-lo funcional.
 
-É importante destacar a utilização do Trello se a equipe está procurando uma maneira simples de visualizar
-seu trabalho com quadros Kanban. O Trello é uma ferramenta prática para gestão geral de tarefas para
-projetos de todos os tamanhos. As equipes arrastam tarefas de um quadro para outro à medida que o
-trabalho é concluído. >
+![Modelo cascata com trello](https://user-images.githubusercontent.com/79286393/202350013-25e93586-30e2-4ae5-9f67-5795fe756647.png)
 
-<Importar imagem do Trello do projeto aqui. >
+
