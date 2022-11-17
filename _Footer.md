@@ -1,2 +1,4 @@
 
-![PratCo Logo Principal ](https://user-images.githubusercontent.com/79286393/202349491-437c742f-ddad-4d93-9189-2e499672d129.png)
+![151353231_210004144703243_1380103150538944802_n](https://user-images.githubusercontent.com/79286393/202349683-231686ac-45bf-487f-a035-c7df9ef3a5f9.jpg)
+
+
