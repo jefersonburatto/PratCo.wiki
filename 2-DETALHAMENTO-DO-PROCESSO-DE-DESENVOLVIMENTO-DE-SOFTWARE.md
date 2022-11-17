@@ -4,3 +4,5 @@ Esta seção descreve as diversas fases, tarefas e atividades que compreendem o 
 ![Modelo cascata com trello](https://user-images.githubusercontent.com/79286393/202350013-25e93586-30e2-4ae5-9f67-5795fe756647.png)
 
 
+
+
