@@ -31,7 +31,7 @@ Esta seção apresenta o Business Model Canvas, mais conhecido como Canvas, uma 
 8. Fontes de receita: Sem receita.
 9. Estrutura de custos: Marketing e Desenvolvimento da plataforma.
 
-![Business Model Canvas](https://www.canva.com/design/DAFR4lS5pUk/QSwxsvqiyLLzE7FqzINboA/view?utm_content=DAFR4lS5pUk&utm_campaign=designshare&utm_medium=link2&utm_source=sharebutton)
+![Parcerias principais](https://user-images.githubusercontent.com/79286393/202350476-e8668fd4-e8b1-4c3c-b930-080cba6af3e9.jpg)
 
 ## 1.3 VISÃO GERAL DA SOLUÇÃO
 
