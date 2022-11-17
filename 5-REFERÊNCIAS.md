@@ -1,1 +1,1 @@
-<Nesta seção, são apresentadas as referências utilizadas para a elaboração deste documento.>
+Foram utilizados como referências para criação deste documento os materiais disponibilizados na matéria de Engenharia de Software da Faculdade CESUSC, além da consulta do Guia Markdown no site https://www.markdownguide.org/cheat-sheet/
