@@ -31,7 +31,7 @@ Esta seção apresenta o Business Model Canvas, mais conhecido como Canvas, uma 
 8. Fontes de receita: Sem receita.
 9. Estrutura de custos: Marketing e Desenvolvimento da plataforma.
 
-![Business Model Canvas](https://drive.google.com/file/d/1BCLuitt4hiLYtnwYkWTRPPor9TYCxOFd/view?usp=sharing)
+![Business Model Canvas](https://www.canva.com/design/DAFR4lS5pUk/QSwxsvqiyLLzE7FqzINboA/view?utm_content=DAFR4lS5pUk&utm_campaign=designshare&utm_medium=link2&utm_source=sharebutton)
 
 ## 1.3 VISÃO GERAL DA SOLUÇÃO
 
@@ -49,24 +49,29 @@ informações com a aplicação a ser desenvolvida. >
 
 | Ator |  Descrição |
 |-----------------| ---------------|
-| < Indique o nome do ator >  | <Apresente uma breve descrição do ator. Se o ator for uma generalização de um conjunto de atores, isso deve ser indicado.> |
-|              |           |
-|              |           |
+| Administrador | Além de administrar o correto funcionamento do sistema e informações disponibilizadas nele. |
+| Estabelecimentos | Responsável pela disponibilização dos produtos na plataforma online.|
+| Clientes/Usuários | Responsável pela compra dos produtos disponíveis na plataforma.|
 
 ## 1.5 REQUISITOS FUNCIONAIS
 
 Esta seção apresenta as necessidades, características ou funcionalidades esperadas nos processos que são atendidos pelo software proposto.
 
-<Em sistemas grandes é comum haver muitos casos de uso e, para facilitar a visualização deste documento,
-você pode agrupá-los em subseções de casos de uso correlacionados.>
+Como o sistema ainda está em desenvolvimento, é apresentado apenas alguns dos requisitos funcionais do mesmo.
 
-| [RF xxx ] < Nome do requisito funcional >     |
+| [RF01] O sistema deve permitir o cadastro, atualização e exclusão do consumidor que irá adquirir os produtos disponibilizados no sistema.     |
 |--------------------------------|
-| **Prioridade**: ( ) Desejável ( ) Essencial ( ) Importante |
-
-Exemplos de requisitos funcionais:
- - O sistema deve permitir a geração da folha de pagamento a partir de um período especificado pelo usuário e com base no registro de produção dos operários.
- - O sistema deve gerar extrato bancário contendo nome, hora, data, saldo e movimentação.
+| **Prioridade**: ( ) Desejável (x) Essencial ( ) Importante |
+| [RF02] O sistema deve permitir que os estabelecimentos possam manter dados de cadastro dos produtos.     |
+| **Prioridade**: ( ) Desejável ( ) Essencial (x) Importante |
+| [RF03] O sistema deve permitir o cadastro, atualização e exclusão do estabelecimento que ira disponibilizar os produtos no sistema.     |
+| **Prioridade**: ( ) Desejável (x) Essencial ( ) Importante |
+| [RF04] O sistema deve autorizar pagamentos dos consumidores pelo site via Pix e Cartão de Crédito.    |
+| **Prioridade**: ( ) Desejável (x) Essencial ( ) Importante |
+| [RF05] O sistema deve exibir uma listagem de estabelecimentos e produtos para o consumidor possa selecionar o produto desejado    |
+| **Prioridade**: ( ) Desejável ( ) Essencial (x) Importante |
+| [RF06] O sistema deve permitir que o consumidor ao selecionar um produto, possa visualizar as especificações detalhadas dos produto selecionado (descrição, quantidade, preço)      |
+| **Prioridade**: (x) Desejável ( ) Essencial ( ) Importante |
 
 ## 1.6 REQUISITOS NÃO FUNCIONAIS
 
@@ -94,13 +99,21 @@ Nesta seção, estão especificados os requisitos não funcionais ou atributos d
 <Cada RNF deve ser especificado em uma subseção própria, como indicado abaixo. Descreva o RNF,
 assinale sua prioridade.>
 
-| [RNF xxx ] < Nome do requisito funcional >           |
+| [RNF 01] O sistema deve ser desenvolvido para plataformas WEB          |
 |--------------------------------|
-| **Prioridade**: ( ) Desejável ( ) Essencial ( ) Importante |
-
-<Exemplos de requisitos não funcionais:
- - Quando o sistema gerar o extrato bancário o sistema deve imprimir o extrato em até 5 segundos.
- - O sistema deve ser desenvolvido utilizando a linguagem Java.>
+| **Prioridade**: ( ) Desejável (x) Essencial ( ) Importante |
+| [RNF 02] O front-end do sistema deve ser desenvolvido utilizando React.js            |
+| **Prioridade**: (x) Desejável ( ) Essencial ( ) Importante |
+| [RNF 03] O back-end do sistema deve ser desenvolvido utilizando linguagem Java e framework Spring Boot           |
+| **Prioridade**: (x) Desejável ( ) Essencial ( ) Importante |
+| [RNF 04] O sistema irá conter os termos de condição de uso para estabelecimentos, conforme a legislação vigente.           |
+| **Prioridade**: ( ) Desejável (x) Essencial ( ) Importante |
+| [RNF 05] O sistema deverá utilizar como armazenamento de dados SGBD MySQL.           |
+| **Prioridade**: (x) Desejável ( ) Essencial ( ) Importante |
+| [RNF 06] O sistema deve apresentar cores agradáveis para a visualização do usuário.           |
+| **Prioridade**: ( ) Desejável ( ) Essencial (x) Importante |
+| [RNF 07] O sistema deve permitir a autenticação dos usuários por e-mail  para que possam acessar o sistema.          |
+| **Prioridade**: ( ) Desejável ( ) Essencial (x) Importante |
 
 ## 1.7 REGRA DE NEGÓCIO 
 
